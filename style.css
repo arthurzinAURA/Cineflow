@@ -1,169 +1,393 @@
-:root {
-    --azul-escuro: #123499;
-    --azul: #0031fd;
-    --vermelho: #b4182d;
-    --texto-principal: #000521;
-    --texto-secundario: #250902;
-    --cor-borda: #2d0000;
-    --cor-fundo: #ffffff;
-    --vermelho-escuro: #7b0202;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
-    font-family: "Nunito", sans-serif;
-    color: var(--texto-principal);
+    font-family: 'Inter', sans-serif;
+    background: #fdf7ff;
+    color: #A855F7;
 }
 
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
+/* MENU */
 
 .header {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background-color: var(--cor-fundo);
-    border-bottom: 1px solid var(--cor-borda);
-}
-
-.header-inner {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 24px;
+    width: 100%;
+    min-height: 105px;
+    background: #e2dddd;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 24px;
-    position: relative; /* Necessário para alinhar o menu mobile de forma fixa */
+    padding: 20px 5%;
+    border-bottom: 1px solid #e5e7eb;
 }
 
 .logo {
     display: flex;
     align-items: center;
-    gap: 8px;
-    font-size: 20px;
+    gap: 10px;
+}
+
+.logo span {
+    font-size: 38px;
+}
+
+.logo h2 {
+    color: #af1313;
+    font-size: 27px;
     font-weight: 800;
-    color: var(--texto-principal);
-    text-decoration: none;
-    /* transition: transform 0.3s ease; */
 }
 
-/* .logo:hover { */
-    /* transform: scale(1.08); */
-/* } */
-
-.logo img {
-    width: 65px;
-    transition: transform 0.3s ease;
+.logo h2 span {
+    color: #17418b;
+    font-size: 27px;
 }
 
-.logo img:hover {
-    transform: scale(1.3);
-}
-
-/* Passo 2: Estilização padrão do botão hambúrguer (escondido em telas grandes) */
-
-.hamburguer {
-    display: none;        /* Esconde o botão por padrão no computador */
-    font-size: 28px;      /* Deixa o ícone ☰ grande e fácil de clicar */
-    background: none;     /* Remove o fundo cinza padrão de botões */
-    border: none;         /* Remove as bordas padrão de botões */
-    cursor: pointer;      /* Transforma a seta do mouse na mãozinha de clique */
-    color: var(--texto-principal);
-}
-
-
-
-
-
-
-.nav {
+.navbar {
     display: flex;
-    align-items: center;
-    gap: 32px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-} 
+    gap: 30px;
+}
 
-.nav a {
+.navbar a {
     text-decoration: none;
-    color: var(--texto-secundario);
-    font-size: 15px;
-    font-weight: 500;
-    padding: 6px 0;
-    transition: color 0.3s ease;
-    white-space: nowrap;
+    color: #26364d;
+    font-size: 14px;
+    font-weight: 600;
+    padding-bottom: 8px;
+    transition: 0.3s;
 }
 
-.nav a:hover {
-    color: var(--texto-principal);
+.navbar a:hover,
+.navbar .active {
+    color: #b71932;
+    border-bottom: 3px solid #9c05c2;
 }
 
-.actions {
+.header-buttons {
     display: flex;
-    align-items: center;
     gap: 12px;
 }
 
-.btn {
-    font-family: inherit;
+.header-buttons button {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.login {
+    background: #1645a1;
+}
+
+.register {
+    background: #c41430;
+}
+
+/* BANNER */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+    padding: 40px 5%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #a51d35;
+    font-weight: 800;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 4vw, 53px);
+    line-height: 1.2;
+    color: #17418b;
+    font-weight: 800;
+    margin: 20px 0 15px;
+}
+
+.hero h1 span {
+    color: #c41632;
+}
+
+.hero-content p {
+    color: #526174;
+    font-size: 17px;
+    line-height: 1.7;
+    max-width: 590px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 28px;
+}
+
+.hero-buttons a {
+    padding: 17px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.explore {
+    background: #c41430;
+    color: white;
+}
+
+.explore:hover {
+    background: #a30e27;
+    transform: translateY(-3px);
+}
+
+.learn {
+    color: #173b78;
+    border: 2px solid #173b78;
+    background: white;
+}
+
+.learn:hover {
+    background: #173b78;
+    color: white;
+}
+
+.features {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.features div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #b71932;
+    font-size: 23px;
+    padding-right: 20px;
+    border-right: 1px solid #d6d9df;
+}
+
+.features div:last-child {
+    border: none;
+}
+
+.features span {
+    color: #35445a;
     font-size: 14px;
     font-weight: 600;
-    border-radius: 8px;
-    padding: 10px 18px;
-    cursor: pointer;
-    border: 1px solid transparent;
-    text-decoration: none;
-    display: inline-flex;
+}
+
+.hero-image {
+    height: 490px;
+    overflow: hidden;
+    border-radius: 14px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* FILMES */
+
+.movies-section {
+    padding: 10px 5% 50px;
+}
+
+.section-header {
+    display: flex;
     align-items: center;
-    border-color: var(--cor-borda);
+    justify-content: space-between;
+    margin-bottom: 22px;
 }
 
-.btn-entrar {
-    background-color: var(--azul);
-    color: #ffffff;
-    border-color: var(--cor-borda);
+.section-header h2 {
+    font-size: 24px;
+    color: #173b78;
+    border-left: 6px solid #c41430;
+    padding-left: 12px;
 }
 
-.btn-entrar:hover {
-    border-color: var(--texto-principal);
+.section-header a {
+    text-decoration: none;
+    color: #173b78;
+    font-weight: 700;
+    font-size: 14px;
 }
 
-.btn-cadastrar {
-    background-color: var(--vermelho);
-    color: #ffffff;
+.movie-container {
+    position: relative;
+    display: flex;
+    align-items: center;
 }
 
-.btn-cadastrar:hover {
-    background-color: var(--vermelho-escuro);
-    transition: 0.5s ease;
+.movie-list {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 5px;
 }
 
-@media (max-width: 768px) {
-    /* 2. MOSTRAR O BOTÃO NO CELULAR */
-    .hamburguer {
-        display: block;    /* O botão ☰ deixa de ser invisível e aparece */
+.movie-list::-webkit-scrollbar {
+    display: none;
+}
+
+.movie-card {
+    min-width: 190px;
+    max-width: 190px;
+    background: white;
+    border: 1px solid #e4e7ec;
+    border-radius: 9px;
+    overflow: hidden;
+    padding-bottom: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.movie-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.movie-card img {
+    width: 100%;
+    height: 225px;
+    object-fit: cover;
+}
+
+.movie-card h3 {
+    font-size: 13px;
+    margin: 10px 8px 5px;
+    color: #24364d;
+}
+
+.movie-card p {
+    font-size: 12px;
+    color: #8490a0;
+    margin: 0 8px 8px;
+}
+
+.movie-card span {
+    font-size: 13px;
+    color: #35445a;
+    margin-left: 8px;
+}
+
+.arrow {
+    position: absolute;
+    z-index: 2;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 50%;
+    background: white;
+    color: #173b78;
+    font-size: 28px;
+    cursor: pointer;
+    box-shadow: 0 2px 10px #0002;
+}
+
+.arrow:hover {
+    background: #173b78;
+    color: white;
+}
+
+.left {
+    left: -20px;
+}
+
+.right {
+    right: -20px;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #ddd;
+    color: #697586;
+    font-size: 13px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1000px) {
+    .header {
+        flex-wrap: wrap;
+        gap: 20px;
     }
 
-    /* 3. ESCONDER O MENU HORIZONTAL */
-    .nav {
-        display: none;         /* O menu com os links some da barra principal */
-        flex-direction: column;/* Força os links a ficarem um embaixo do outro */
-        width: 100%;           /* Ocupa a largura total da tela */
-        position: absolute;    /* Permite mover o menu livremente na tela */
-        top: 100%;             /* Gruda o menu aberto logo abaixo do cabeçalho */
-        left: 0;
-        background-color: var(--cor-fundo);
-        padding: 20px;
-        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra para parecer um menu flutuante */
-        gap: 16px;             /* Dá um espaço entre um link e outro */
+    .navbar {
+        gap: 15px;
+        flex-wrap: wrap;
     }
 
-    /* 4. A CLASSE QUE ABRE O MENU */
-    .nav.ativo {
-        display: flex;         /* Quando o menu tiver a classe "ativo", ele aparece! */
+    .hero {
+        gap: 25px;
+    }
+
+    .hero-image {
+        height: 380px;
+    }
+}
+
+@media (max-width: 700px) {
+    .header {
+        justify-content: center;
+    }
+
+    .navbar {
+        justify-content: center;
+    }
+
+    .header-buttons {
+        justify-content: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 35px;
+    }
+
+    .hero-image {
+        height: 280px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .features {
+        gap: 15px;
+    }
+
+    .features div {
+        border: none;
+    }
+
+    .section-header h2 {
+        font-size: 19px;
     }
 }

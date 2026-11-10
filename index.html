@@ -1,42 +1,144 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CineFlow</title>
+    <title>CineFlow - Seu universo de entretenimento</title>
     <link rel="stylesheet" href="style.css">
-
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
+
+    <!-- MENU -->
     <header class="header">
-        <div class="header-inner">
-            <a href="#" class="logo">
-                <img src="/assets/logo.png" alt="Logo Cineflow">
-                <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <div class="logo">
+            <span>🎬</span>
+            <h2>Cine<span>Flow</span></h2>
+        </div>
 
+        <nav class="navbar">
+            <a href="#" class="active">Início</a>
+            <a href="#filmes">Filmes</a>
+            <a href="#filmes">Séries</a>
+            <a href="#categorias">Categorias</a>
+            <a href="#filmes">Pesquisa</a>
+            <a href="#contato">Contato</a>
+        </nav>
 
-                <h2 style="color: #b4182d;">Cine<span
-                style="color: #123499;">Flow</span></h2>
-            </a>
-
-            <button class="hamburguer" id="btn-menu">☰</button>
-
-            <ul class="nav" id="nav">
-                <li><a href="#">Início</a></li>
-                <li><a href="#">Filmes</a></li>
-                <li><a href="#">Séries</a></li>
-                <li><a href="#">Categorias</a></li>
-                <li><a href="#">Pesquisa</a></li>
-                <li><a href="#">Contato</a></li>
-            </ul>
-
-            <div class="actions">
-                <a href="#" class="btn btn-entrar">Entrar</a>
-                <a href="#" class="btn btn-cadastrar">Cadastrar</a>
-            </div>
+        <div class="header-buttons">
+            <button class="login">Entrar</button>
+            <button class="register">Cadastrar</button>
         </div>
     </header>
+
+    <!-- BANNER PRINCIPAL -->
+    <main>
+        <section class="hero">
+
+            <div class="hero-content">
+                <span class="subtitle">FILMES PARA TODOS OS MOMENTOS</span>
+
+                <h1>
+                    DESCUBRA UM MUNDO
+                    DE <span>FILMES</span>
+                </h1>
+
+                <p>
+                    Encontre filmes que combine com voce. e escolha o que assistir
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#filmes" class="explore">▶ VerFilmes</a>
+                    <a href="#categorias" class="learn">⌕ Saiba mais</a>
+                </div>
+
+                <div class="features" id="categorias">
+                    <div>🎬 <span>Diversos gêneros</span></div>
+                    <div>☆ <span>Grandes sucessos</span></div>
+                    <div>ϟ <span>Lançamentos</span></div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://i.pinimg.com/1200x/fa/4d/8b/fa4d8bf1c6ba84dd7f6a571268679d3c.jpg"
+                    alt="Pessoa com varias opçoes de filmes"
+                >
+            </div>
+
+        </section>
+
+        <!-- FILMES EM DESTAQUE -->
+        <section class="movies-section" id="filmes">
+
+            <div class="section-header">
+                <h2>FILMES EM DESTAQUE</h2>
+                <a href="#filmes">Ver todos →</a>
+            </div>
+
+            <div class="movie-container">
+
+                <button class="arrow left" id="prev">‹</button>
+
+                <div class="movie-list" id="movieList">
+
+                    <div class="movie-card">
+                        <img src="https://image.tmdb.org/t/p/w500/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg" alt="Homem-Aranha">
+                        <h3>Homem-Aranha</h3>
+                        <p>2021</p>
+                        <span>⭐ 8.2</span>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="https://i.pinimg.com/736x/db/54/af/db54afe17313140fe46f257a8b3283fe.jpg" alt="Squid Game">
+                        <h3>Squid Game</h3>
+                        <p>2021</p>
+                        <span>⭐ 8.6</span>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="https://i.pinimg.com/736x/26/a4/3f/26a43ffe6804e08d15ba447ccaf17d57.jpg" alt="Neymar o caos perfeito">
+                        <h3>Neymar o caos perfeito</h3>
+                        <p>2022</p>
+                        <span>⭐ 8.1</span>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="https://i.pinimg.com/1200x/0b/ab/41/0bab417a67d74c67c1afbb6732089275.jpg" alt="La casa de Papel">
+                        <h3>La casa de Papel</h3>
+                        <p>2021</p>
+                        <span>⭐ 8.7</span>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="https://i.pinimg.com/736x/10/99/df/1099dfe8083183ed47b90a17ac403684.jpg" alt="IT a coisa">
+                        <h3>IT a coisa</h3>
+                        <p>2020</p>
+                        <span>⭐ 7.2</span>
+                    </div>
+
+                    <div class="movie-card">
+                        <img src="https://i.pinimg.com/736x/1b/82/e1/1b82e156bba2d981d583493ff1612e38.jpg" alt="Transformers">
+                        <h3>Transformers</h3>
+                        <p>2012</p>
+                        <span>⭐ 8.8</span>
+                    </div>
+
+                </div>
+
+                <button class="arrow right" id="next">›</button>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="contato">
+        <p>© 2026 CineFlow - Todos os direitos reservados.</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
