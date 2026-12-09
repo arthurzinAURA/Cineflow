@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-    <script src="script.js" defer></script>
 </head>
 <body>
     <div class="acesso">
@@ -40,6 +39,18 @@
                     <label for="email">E-mail</label>
                     <input type="email" id="email" placeholder="seu@email.com" required>
 
+                    <label for="genero">Gênero favorito</label>
+                    <select id="genero" required>
+                        <option value="">Selecione</option>
+                        <option>Ação</option>
+                        <option>Comédia</option>
+                        <option>Drama</option>
+                        <option>Terror</option>
+                        <option>Romance</option>
+                        <option>Ficção científica</option>
+                        <option>Animação</option>
+                    </select>
+
                     <label for="senha">Senha</label>
                     <input type="password" id="senha" placeholder="Mínimo de 6 caracteres" minlength="6" required>
 
@@ -51,7 +62,7 @@
                         Aceito os <a href="#">Termos de Uso</a>
                     </label>
 
-                    <button type="submit" class="btn btn-primario btn-grande">Criar conta</button>
+                    <button type="submit" class="btn btn-primario btn-grande" id="btn-cadastrar">Criar conta</button>
                     <p class="form-aviso" id="form-aviso"></p>
                 </form>
 
@@ -59,5 +70,9 @@
             </div>
         </main>
     </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="./js/cadastro.js"></script>
 </body>
 </html>

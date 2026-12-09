@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | CineFlow</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+</head>
+<!-- "pagina-dashboard" deixa a página ESCONDIDA até o JavaScript confirmar o login -->
+<body class="pagina-dashboard">
+
+    <header class="dash-topo">
+        <div class="container dash-topo-inner">
+            <a href="index.html" class="dash-logo">CINEFLOW</a>
+
+            <div class="dash-usuario">
+                <span class="material-symbols-outlined">account_circle</span>
+                <span id="nome-topo"></span>
+                <button type="button" class="btn btn-entrar" id="btn-sair">
+                    <span class="material-symbols-outlined">logout</span>
+                    Sair
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="container dash">
+        <h1>Olá, <span id="nome-usuario"></span>!</h1>
+        <p class="dash-subtitulo">Pronto para a sessão de hoje?</p>
+
+        <!-- Números fixos por enquanto -->
+        <div class="dash-cards">
+            <article class="dash-card">
+                <span class="material-symbols-outlined">bookmark</span>
+                <div>
+                    <strong>0</strong>
+                    <p>Minha lista</p>
+                </div>
+            </article>
+            <article class="dash-card">
+                <span class="material-symbols-outlined">favorite</span>
+                <div>
+                    <strong>0</strong>
+                    <p>Favoritos</p>
+                </div>
+            </article>
+            <article class="dash-card">
+                <span class="material-symbols-outlined">check_circle</span>
+                <div>
+                    <strong>0</strong>
+                    <p>Assistidos</p>
+                </div>
+            </article>
+        </div>
+
+        <section class="dash-box">
+            <h2>Seus dados</h2>
+            <ul class="dash-dados">
+                <li><strong>E-mail:</strong> <span id="email-usuario"></span></li>
+                <li><strong>Gênero favorito:</strong> <span id="genero-usuario"></span></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- A ORDEM IMPORTA: 1) biblioteca  2) conexão  3) código da página -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="./js/dashboard.js"></script>
+</body>
+</html>

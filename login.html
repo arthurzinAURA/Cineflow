@@ -7,7 +7,6 @@
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
-    <script src="script.js" defer></script>
 </head>
 <body>
     <div class="acesso">
@@ -48,7 +47,7 @@
                         <a href="#">Esqueci minha senha</a>
                     </div>
 
-                    <button type="submit" class="btn btn-primario btn-grande">Entrar</button>
+                    <button type="submit" class="btn btn-primario btn-grande" id="btn-entrar">Entrar</button>
                     <p class="form-aviso" id="form-aviso"></p>
                 </form>
 
@@ -56,5 +55,8 @@
             </div>
         </main>
     </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase.js"></script>
+    <script src="./js/login.js"></script>
 </body>
 </html>
